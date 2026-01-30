@@ -1,0 +1,10 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "/graphql"
+  },
+  "response": {
+    "status": 200,
+    "transformers": ["graphql-field-aware-transformer"]
+  }
+}
